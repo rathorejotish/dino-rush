@@ -28,5 +28,7 @@ JDK 8 or newer (`javac -version` to check).
 Speed increases over time, birds appear after 300 points, and the screen switches to night mode every 700 points. The high score is saved in `highscore.txt`.
 
 ## PROJECT INFO
- DINO RUSH GAME
- Jotish 2K26/CSM/47
+ DINO RUSH GAME  
+
+## MADE BY
+JOTISH 2K26/CSM/47
